@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #3a2c63;
+  background-color: #F5F5F5;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.login {
+  background-color: #9f79d6;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 12px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.login:hover {
+  background-color: #875ec0;
+  color: white;
+}
+
+.top h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 3rem;
+  color: #3a2c63;
+}
+
+.top p {
+  font-size: 1.2rem;
+  color: #3a2c63;
+  margin: 16px 0;
+}
+
+.top a {
+  color: white;
+  background-color: #9f79d6;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.EspacoSensorial {
+  background-color: #f5f0fa;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.EspacoSensorial h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.5rem;
+}
+
+.EspacoSensorial .links {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.EspacoSensorial a {
+  color: #6a46ad;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.VideosHistorias {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+  background-color: #faf8ff;
+}
+
+.VideosHistorias div {
+  max-width: 300px;
+  text-align: center;
+}
+
+.VideosHistorias img {
+  width: 100%;
+  border-radius: 12px;
+}

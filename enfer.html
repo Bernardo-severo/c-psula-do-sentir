@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="imgpcs/logo.png" type="image/x-icon">
+  <title>Cuidador</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <div class="container mt-5">
+    <div class="card p-4 shadow">
+      <h4>Cadastrar Novo Usuário</h4>
+      <div class="row g-2 mb-3">
+        <h2 class="mb-3">Área do Cuidador</h2>
+        <div class="col-md-6">
+          <input type="text" id="newUser" class="form-control" placeholder="Novo usuário">
+        </div>
+        <div class="col-md-6">
+          <input type="password" id="newPass" class="form-control" placeholder="Senha do novo usuário">
+        </div>
+      </div>
+      <button onclick="addUser()" class="btn" style="background-color: #875ec0; color: white;">Cadastrar</button>
+        <h4 class="mt-4" style="text-align: center;"><strong>de Usuários Cadastrados</strong></h4>
+        <table class="table table-striped mt-2">
+          <thead>
+           <tr>
+            <th>Usuário</th>
+          </tr>
+          </thead>
+          <tbody id="usuariosTable">
+    
+          </tbody>
+        </table>
+      <button onclick="logout()" class="btn btn-outline-secondary ms-2">Sair</button>
+    </div>
+
+</body>
+</html>
+<script src="users.js"></script>
+<script>
+  const currentUser = JSON.parse(sessionStorage.getItem("loggedUser"));
+  if (!currentUser || currentUser.role !== "admin") {
+    window.location.href = "index.html";
+  } else {
+    listarUsuarios(); 
+  }
+</script>
+</body>
+</html>

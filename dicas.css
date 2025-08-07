@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #3a2c63;
+  background-color: #F5F5F5;
+}
+
+
+.login {
+  background-color: #8f3aa8;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 12px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.conforto h2 {
+  font-family: 'DM Serif Display', serif;
+  color: #5a2a86;
+  text-align: center;
+  font-style: italic;
+  margin: 2rem 0;
+}
+
+h3 {
+  color: #5a2a86;
+}
+
+p {
+  font-family: 'Arial', sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0.2rem 0;
+}
+
+.conforto {
+  max-width: 800px;
+  margin: auto;
+}
+
+.conforto div {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.icon1 {
+  width: 15%;
+  height: auto;
+}
+.alivio {
+  margin-left: 30%;
+}
+.alivio p {
+  text-align: left;
+  width: 50%;
+  height: auto;
+}
+
+.icon2 {
+  width: 15%;
+  height: auto;
+}
+.respiratorio {
+  margin-left: 30%;
+}
+.respiratorio p {
+  text-align: left;
+  width: 50%;
+  height: auto;
+}
+
+.icon3 {
+  width: 15%;
+  height: auto;
+}
+.cama {
+  margin-left: 30%;
+}
+.cama p {
+  text-align: left;
+  width: 50%;
+  height: auto;
+}
+
+.icon4 {
+  width: 15%;
+  height: auto;
+}
+.alimentacao {
+  margin-left: 30%;
+}
+.alimentacao p {
+  text-align: left;
+  width: 50%;
+  height: auto;
+}
+
+.icon5 {
+  width: 15%;
+  height: auto;
+}
+.sono {
+  margin-left: 30%;
+}
+.sono p {
+  text-align: left;
+  width: 50%;
+  height: auto;
+}
+
+.icon6 {
+  width: 15%;
+  height: auto;
+}
+.ambiente {
+  margin-left: 30%;
+}
+.ambiente p {
+  text-align: left;
+  width: 50%;
+  height: auto;
+}
